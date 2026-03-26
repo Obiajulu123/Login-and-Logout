@@ -1,0 +1,10 @@
+.home-wrapper{
+    color:Green; 
+    display: flex;
+    justify-Content:center;
+    flex-direction: column;
+    align-Items:center;
+    height: 90vh;
+    font-size: 24px;
+    font-weight: bolder;
+}

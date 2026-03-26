@@ -1,0 +1,13 @@
+.nav-main{
+    background-color: aquamarine;
+    display: flex;
+    justify-content: space-around;
+    font-size: 26px;
+    text-decoration: none;
+    text-decoration-line: none;
+    text-indent: 10px;  
+}
+.nav-left{
+    display: flex;
+    justify-content: space-around;
+}
